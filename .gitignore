@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+artifacts/*.joblib
+database.sqlite
+/data/Reviews.csv
